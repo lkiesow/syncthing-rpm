@@ -14,7 +14,7 @@
 
 
 Name:          syncthing
-Version:       2.1.7
+Version:       2.2.0
 Release:       1%{?dist}
 Summary:       Open Source Continuous File Synchronization
 
@@ -121,6 +121,9 @@ fi
 
 
 %changelog
+* Tue Dec 08 2026 Lars Kiesow <lkiesow@uos.de> - 2.2.0-1
+- Update to 2.2.0
+
 * Wed Oct 21 2026 Lars Kiesow <lkiesow@uos.de> - 2.1.7-1
 - Update to 2.1.7
 
